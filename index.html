@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#141b19">
+    <meta name="description" content="Tank Lab Simulator — a source-transparent educational MBT engineering reference.">
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="styles.css">
+    <title>TANK LAB SIMULATOR</title>
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <a class="brand" href="#dashboard" aria-label="Tank Lab dashboard">
+          <span class="brand-mark">TL</span>
+          <span><b>TANK LAB</b><small>SIMULATOR / OPEN DATA</small></span>
+        </a>
+        <div class="sidebar-label">WORKSPACE</div>
+        <nav class="primary-nav" aria-label="Main navigation">
+          <button class="nav-link active" data-view="dashboard"><span class="nav-icon">▦</span>Dashboard</button>
+          <button class="nav-link" data-view="vehicles"><span class="nav-icon">▤</span>Vehicle database</button>
+          <button class="nav-link" data-view="viewer"><span class="nav-icon">◫</span>Technical viewer</button>
+          <button class="nav-link" data-view="comparison"><span class="nav-icon">⇄</span>Comparison <span class="nav-count" id="compare-count">0</span></button>
+          <button class="nav-link" data-view="simulator"><span class="nav-icon">◉</span>Survivability lab</button>
+          <button class="nav-link" data-view="reports"><span class="nav-icon">▧</span>Reports</button>
+        </nav>
+        <div class="sidebar-bottom">
+          <div class="connection"><i></i><span>LOCAL DATABASE</span></div>
+          <p>Educational reference only.<br>Unknown data is never estimated.</p>
+        </div>
+      </aside>
+
+      <div class="workspace">
+        <header class="topbar">
+          <div><span class="crumb">TANK LAB</span><span class="crumb-divider">/</span><span id="current-section">DASHBOARD</span></div>
+          <div class="topbar-right"><span class="snapshot-label">DATA SNAPSHOT</span><strong id="snapshot-date">—</strong><button class="icon-button" id="print-current" title="Print current report" aria-label="Print current report">⎙</button></div>
+        </header>
+
+        <main id="main-content">
+          <section class="view-panel active" id="view-dashboard" aria-labelledby="dashboard-title">
+            <div class="page-heading">
+              <div><p class="eyebrow">FLEET OVERVIEW <span class="live-dot"></span></p><h1 id="dashboard-title">Engineering dashboard</h1><p class="subheading">A source-linked survey of modern main battle tanks. Programme status is kept distinct from operational service.</p></div>
+              <button class="button button-quiet" data-go="vehicles">Browse vehicle library <span>→</span></button>
+            </div>
+            <div class="stat-grid" id="dashboard-stats"></div>
+            <div class="dashboard-grid">
+              <article class="panel country-panel"><div class="panel-heading"><div><p class="eyebrow">REPRESENTATION</p><h2>Country distribution</h2></div><span class="panel-meta">10 countries</span></div><div id="country-chart" class="country-chart"></div></article>
+              <article class="panel status-panel"><div class="panel-heading"><div><p class="eyebrow">SERVICE STATUS</p><h2>Fleet readiness context</h2></div><span class="panel-meta">Publicly reported</span></div><div id="status-chart" class="status-chart"></div><p class="fine-print">Categories describe public programme status, not unit readiness, availability or combat effectiveness.</p></article>
+            </div>
+            <div class="panel-heading section-gap"><div><p class="eyebrow">QUICK ACCESS</p><h2>Vehicle profiles</h2></div><button class="text-button" data-go="vehicles">All vehicles →</button></div>
+            <div id="dashboard-vehicles" class="quick-grid"></div>
+          </section>
+
+          <section class="view-panel" id="view-vehicles" aria-labelledby="vehicles-title">
+            <div class="page-heading compact"><div><p class="eyebrow">LIBRARY / 10 VEHICLES</p><h1 id="vehicles-title">Vehicle database</h1><p class="subheading">Compare source-backed specifications, crew arrangements, protection systems and confidence notes.</p></div></div>
+            <div class="filter-bar panel">
+              <label class="field"><span>Search vehicles</span><input id="vehicle-search" type="search" placeholder="Name, country or manufacturer"></label>
+              <label class="field"><span>Country</span><select id="country-filter"><option value="">All countries</option></select></label>
+              <label class="field"><span>Programme status</span><select id="vehicle-status-filter"><option value="">All statuses</option></select></label>
+              <span class="filter-count" id="vehicle-count">—</span>
+            </div>
+            <div id="vehicle-grid" class="vehicle-grid"></div>
+          </section>
+
+          <section class="view-panel" id="view-viewer" aria-labelledby="viewer-title">
+            <div class="page-heading compact"><div><p class="eyebrow">EXTERNAL FORM & CREW SYSTEMS</p><h1 id="viewer-title">Technical viewer</h1><p class="subheading">Educational exterior schematics with source-limited crew and powerpack notes. No classified internal layout is inferred.</p></div></div>
+            <div class="viewer-toolbar panel">
+              <label class="field"><span>Vehicle</span><select id="viewer-vehicle"></select></label>
+              <div class="view-switch" role="group" aria-label="Illustration view">
+                <button class="view-button active" data-view-angle="three-quarter">3/4 reference</button>
+                <button class="view-button" data-view-angle="side">Side</button>
+                <button class="view-button" data-view-angle="front">Front</button>
+                <button class="view-button" data-view-angle="top">Top</button>
+              </div>
+            </div>
+            <div class="viewer-layout">
+              <article class="panel viewer-stage"><div class="viewer-titlebar"><div><p class="eyebrow" id="viewer-country">—</p><h2 id="viewer-name">Select a vehicle</h2></div><span class="schematic-tag">SCHEMATIC · NOT TO SCALE</span></div><div id="viewer-drawing" class="viewer-drawing"></div><div class="viewer-legend"><span><i class="legend-dot hull-dot"></i>Hull</span><span><i class="legend-dot turret-dot"></i>Turret</span><span><i class="legend-dot track-dot"></i>Track / running gear</span></div></article>
+              <aside class="panel viewer-notes"><p class="eyebrow">ENGINEERING NOTES</p><h2>Publicly described areas</h2><div id="viewer-facts"></div>
+                <div class="viewer-component-panel"><p class="eyebrow">SELECT A COMPONENT</p><div id="viewer-components" class="viewer-components"></div><p id="viewer-component-description" class="viewer-component-description" aria-live="polite">Choose a component to highlight its broad schematic area or read its data limitations.</p></div>
+                <div class="notice-box"><strong>Layout boundary</strong><p>Compartments are generalized only where the profile describes them. The viewer is not a verified blueprint; classified internal layouts and unverified engine locations are omitted.</p></div></aside>
+            </div>
+          </section>
+
+          <section class="view-panel" id="view-comparison" aria-labelledby="comparison-title">
+            <div class="page-heading compact"><div><p class="eyebrow">SIDE-BY-SIDE ANALYSIS / MAX 4</p><h1 id="comparison-title">Vehicle comparison</h1><p class="subheading">Choose up to four vehicles. Missing and classified information is highlighted rather than filled with estimates.</p></div><button class="button button-quiet" id="clear-comparison">Clear selection</button></div>
+            <div class="comparison-picker panel"><label class="field"><span>Add vehicle</span><select id="comparison-add"><option value="">Choose from database…</option></select></label><div id="comparison-chips" class="comparison-chips"></div><p id="comparison-message" class="inline-message" aria-live="polite"></p></div>
+            <div id="comparison-table" class="comparison-table-wrap"></div>
+            <div class="comparison-note"><span class="notice-icon">i</span><span>Protection technologies are compared descriptively. Classified armor performance is not ranked.</span></div>
+          </section>
+
+          <section class="view-panel" id="view-simulator" aria-labelledby="simulator-title">
+            <div class="page-heading compact"><div><p class="eyebrow">EDUCATIONAL SCENARIO LAB</p><h1 id="simulator-title">Crew survivability assessment</h1><p class="subheading">Explore how documented vehicle features relate to environmental stressors. This tool reports evidence coverage, not survival odds.</p></div><span class="theory-tag">THEORETICAL · NON-PREDICTIVE</span></div>
+            <div class="simulator-layout">
+              <form id="scenario-form" class="panel scenario-form">
+                <p class="eyebrow">SCENARIO INPUT</p><h2>Environmental conditions</h2>
+                <label class="field"><span>Stress scenario</span><select id="scenario-type"><option value="heat">Extreme heat</option><option value="cold">Extreme cold</option><option value="vibration">Mechanical vibration</option><option value="fire">Internal fire</option><option value="smoke">Smoke exposure</option><option value="nbc">NBC protection</option><option value="mechanical-failure">Mechanical failure</option></select></label>
+                <label class="field"><span>Vehicle</span><select id="scenario-vehicle"></select></label>
+                <label class="field"><span>Scenario intensity</span><select id="scenario-intensity"><option value="low">Low</option><option value="moderate" selected>Moderate</option><option value="high">High</option></select></label>
+                <label class="field"><span>Duration <output id="duration-value">10 min</output></span><input id="scenario-duration" type="range" min="1" max="240" value="10"></label>
+                <div id="scenario-parameters" class="scenario-parameters"></div>
+                <details class="condition-details"><summary>Starting vehicle condition assumptions</summary>
+                  <p class="fine-print">Normalized 0–100 indicators chosen for this exercise. Defaults are neutral assumptions, not measured vehicle condition.</p>
+                  <div id="condition-inputs" class="condition-inputs"></div>
+                </details>
+                <div class="simulation-actions"><button class="button button-primary" id="start-simulation" type="submit">Start simulation <span>▶</span></button>
+                  <button class="button" id="pause-simulation" type="button" disabled>Pause</button>
+                  <button class="button" id="reset-simulation" type="button" disabled>Reset</button></div>
+                <div class="simulation-progress"><progress id="simulation-progress" max="100" value="0"></progress><span id="simulation-status" aria-live="polite">Ready</span></div>
+                <p class="fine-print">All outputs are deterministic theoretical indicators—not measured performance or survival probabilities.</p>
+              </form>
+              <article class="panel assessment-panel" id="assessment-result"><div class="empty-state"><span class="empty-symbol">◎</span><h2>Simulation ready</h2><p>Configure a scenario and run it to inspect theoretical system-condition indicators and crew environmental exposure.</p></div></article>
+            </div>
+            <section class="panel simulation-history"><div class="panel-heading"><div><p class="eyebrow">LOCAL SESSION RECORDS</p><h2>Simulation history</h2></div><div class="history-actions"><button class="button" id="compare-history" type="button" disabled>Compare selected</button><button class="button button-quiet" id="clear-history" type="button">Clear history</button></div></div><p class="fine-print">Stored only in this browser using localStorage. Select two saved runs to compare.</p><div id="history-list"></div><div id="history-comparison"></div></section>
+            <div class="panel methodology"><p class="eyebrow">METHOD</p><h2>Theoretical indicators, not predictions</h2><p>Scenario equations, normalized initial conditions and their assumptions are shown with every result. Internal-temperature estimates are classroom approximations, not calibrated tank thermodynamics. Condition indicators, exposure labels and system warnings are deterministic model outputs; they are not protection ratings, failure probabilities, injury predictions or casualty probabilities. Unknown vehicle data remains unknown.</p></div>
+          </section>
+
+          <section class="view-panel" id="view-reports" aria-labelledby="reports-title">
+            <div class="page-heading compact"><div><p class="eyebrow">PRINT & EXPORT</p><h1 id="reports-title">Reports</h1><p class="subheading">Prepare a vehicle profile, selected comparison or environmental evidence summary for print.</p></div><button id="print-report" class="button button-primary">Print report <span>⎙</span></button></div>
+            <div class="report-controls panel">
+              <label class="field"><span>Report type</span><select id="report-type"><option value="vehicle">Vehicle technical profile</option><option value="comparison">Selected vehicle comparison</option><option value="environment">Environmental evidence summary</option></select></label>
+              <label class="field" id="report-vehicle-field"><span>Vehicle</span><select id="report-vehicle"></select></label>
+              <p class="fine-print">Reports use the same local dataset and include source links and confidence notes.</p>
+            </div>
+            <article id="report-preview" class="panel report-preview"></article>
+          </section>
+
+          <div id="loading-state" class="panel loading-state">Loading local vehicle database…</div>
+          <div id="load-error" class="panel error-state" hidden role="alert"></div>
+        </main>
+        <footer class="footer"><span>TANK LAB SIMULATOR</span><span id="data-disclosure">Public-source engineering reference · metric units</span></footer>
+      </div>
+    </div>
+    <dialog id="vehicle-dialog" class="vehicle-dialog"><div class="dialog-head"><div><p class="eyebrow">TECHNICAL PROFILE</p><h2 id="dialog-title"></h2></div><button class="icon-button" id="dialog-close" aria-label="Close profile">×</button></div><div id="dialog-body"></div></dialog>
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    <script type="module" src="app.js"></script>
+  </body>
+</html>

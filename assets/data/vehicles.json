@@ -1,0 +1,1459 @@
+{
+  "schemaVersion": "1.0.0",
+  "dataset": {
+    "title": "Modern Main Battle Tanks",
+    "units": "metric",
+    "snapshotDate": "2026-12-14",
+    "scopeNote": "Operational service, production, prototypes and development programmes are distinguished. Publicly unavailable or variant-uncertain information is recorded as Unknown. Values can differ by configuration.",
+    "researchNote": "Source URLs are provided for traceability. Current status and linked pages were not live-verifiable in this execution environment; recheck dated procurement and service-entry announcements before using this dataset as a current inventory."
+  },
+  "vehicles": [
+    {
+      "id": "m1a2-sepv3",
+      "name": "M1A2 Abrams SEP v3",
+      "country": "United States",
+      "manufacturer": "General Dynamics Land Systems",
+      "introductionYear": {
+        "value": 2020,
+        "note": "SEPv3 production fielding began; not the original Abrams introduction."
+      },
+      "generation": "Third-generation MBT; M1A2 System Enhancement Package Version 3",
+      "operationalStatus": {
+        "category": "operational",
+        "summary": "Fielded U.S. Army variant; the M1A2 SEPv3 is a production and operational configuration.",
+        "asOf": "2026-12-14",
+        "confidence": "high"
+      },
+      "specifications": {
+        "combatWeight": {
+          "value": 73.6,
+          "unit": "t",
+          "confidence": "medium",
+          "note": "Configuration-dependent; commonly published figure."
+        },
+        "crewCapacity": {
+          "value": 4,
+          "unit": "people",
+          "confidence": "high"
+        },
+        "dimensions": {
+          "length": {
+            "value": 9.83,
+            "unit": "m",
+            "note": "Overall length with main gun forward."
+          },
+          "width": {
+            "value": 3.66,
+            "unit": "m",
+            "note": "Width varies with side skirts and transport configuration."
+          },
+          "height": {
+            "value": 2.44,
+            "unit": "m",
+            "note": "Hull roof; published measurement conventions vary."
+          }
+        },
+        "mainArmamentCaliber": {
+          "value": 120,
+          "unit": "mm"
+        },
+        "secondaryArmamentCategories": [
+          "coaxial 7.62 mm machine gun",
+          "commander's 12.7 mm machine gun",
+          "loader's 7.62 mm machine gun"
+        ]
+      },
+      "engine": {
+        "type": "Honeywell AGT1500 gas turbine",
+        "power": {
+          "value": 1119,
+          "unit": "kW"
+        },
+        "confidence": "high"
+      },
+      "mobility": {
+        "maximumRoadSpeed": {
+          "value": 67,
+          "unit": "km/h",
+          "note": "Published figures vary by source and governed configuration."
+        },
+        "operationalRange": {
+          "value": 426,
+          "unit": "km",
+          "note": "Road range; actual range depends strongly on terrain and duty cycle."
+        }
+      },
+      "armament": {
+        "mainGun": "120 mm M256 smoothbore cannon",
+        "secondary": [
+          "coaxial machine gun",
+          "commander-operated machine gun",
+          "loader-operated machine gun"
+        ]
+      },
+      "protection": {
+        "armorTechnology": "Composite armor with classified details; depleted-uranium armor is associated with some U.S. configurations, but exact SEPv3 composition is not public.",
+        "activeProtectionSystem": "Trophy hard-kill APS is fitted to selected U.S. Army SEPv3 vehicles; fit is not universal.",
+        "fireSuppression": "Automatic fire detection and suppression in crew and engine compartments.",
+        "nbcProtection": "NBC filtration/overpressure protection.",
+        "crewProtectionFeatures": [
+          "Ammunition stored in an isolated rear bustle with venting panels.",
+          "Crew compartment separated from stored main-gun ammunition.",
+          "Exact armor layout and protection levels are classified."
+        ]
+      },
+      "crew": {
+        "capacity": 4,
+        "layout": "Driver in hull; commander, gunner and loader in turret.",
+        "internalLayoutDisclosure": "Publicly described at high level only."
+      },
+      "limitations": [
+        "High fuel consumption is a recognized consequence of the gas-turbine powerpack.",
+        "High combat mass constrains bridge, transporter and recovery-vehicle compatibility."
+      ],
+      "reliabilityConcerns": [
+        "No variant-specific, independently comparable fleet reliability rate is publicly established in the cited material."
+      ],
+      "imageAssets": {
+        "referenceIllustration": "assets/images/tanks/m1a2-sepv3.svg",
+        "views": [
+          "three-quarter-front",
+          "side",
+          "front",
+          "rear"
+        ],
+        "kind": "original-schematic-svg",
+        "engineeringAccuracy": "illustrative; not a dimensioned engineering drawing"
+      },
+      "sources": [
+        {
+          "title": "General Dynamics Land Systems — Abrams",
+          "type": "manufacturer",
+          "url": "https://www.gdls.com/abrams.html"
+        },
+        {
+          "title": "U.S. Army — M1 Abrams",
+          "type": "government",
+          "url": "https://www.army.mil/article/203636/m1_abrams_main_battle_tank"
+        },
+        {
+          "title": "U.S. Army — Abrams SEPv3 delivery announcement",
+          "type": "government",
+          "url": "https://www.army.mil/article/263957/army_takes_delivery_of_first_m1a2_sepv3_tank"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "medium-high",
+        "estimatedFields": [
+          "combatWeight",
+          "roadSpeed",
+          "operationalRange",
+          "dimensions"
+        ],
+        "unavailableOrClassifiedFields": [
+          "armor composition and protection ratings",
+          "exact SEPv3 armor package"
+        ],
+        "notes": "Core configuration is well documented; armor composition, exact installed APS coverage and some dimensional conventions are configuration-dependent or not public."
+      }
+    },
+    {
+      "id": "leopard-2a8",
+      "name": "Leopard 2A8",
+      "country": "Germany",
+      "manufacturer": "KNDS Deutschland",
+      "introductionYear": {
+        "value": 2023,
+        "note": "2A8 standard announced; this is not an operational service-entry date."
+      },
+      "generation": "Third-generation MBT; latest Leopard 2 production standard",
+      "operationalStatus": {
+        "category": "production",
+        "summary": "Series-production programme based on the 2A7HU standard with customer-specific equipment. Do not assume every customer has fielded operational 2A8 vehicles.",
+        "asOf": "2026-12-14",
+        "confidence": "medium"
+      },
+      "specifications": {
+        "combatWeight": {
+          "value": 69,
+          "unit": "t",
+          "confidence": "low-medium",
+          "note": "Approximate published figure; exact customer configuration changes mass."
+        },
+        "crewCapacity": {
+          "value": 4,
+          "unit": "people",
+          "confidence": "high"
+        },
+        "dimensions": {
+          "length": {
+            "value": 10.97,
+            "unit": "m",
+            "note": "Overall length with gun forward; source conventions vary."
+          },
+          "width": {
+            "value": 3.77,
+            "unit": "m"
+          },
+          "height": {
+            "value": 3.03,
+            "unit": "m",
+            "note": "Often measured to turret roof; exact convention may vary."
+          }
+        },
+        "mainArmamentCaliber": {
+          "value": 120,
+          "unit": "mm"
+        },
+        "secondaryArmamentCategories": [
+          "coaxial 7.62 mm machine gun",
+          "roof-mounted machine gun / remote weapon station, customer configuration"
+        ]
+      },
+      "engine": {
+        "type": "MTU MB 873 Ka-501 V-12 twin-turbo diesel",
+        "power": {
+          "value": 1103,
+          "unit": "kW"
+        },
+        "confidence": "high"
+      },
+      "mobility": {
+        "maximumRoadSpeed": {
+          "value": 68,
+          "unit": "km/h"
+        },
+        "operationalRange": {
+          "value": 450,
+          "unit": "km",
+          "note": "Commonly published road range; configuration and conditions affect it."
+        }
+      },
+      "armament": {
+        "mainGun": "120 mm Rheinmetall L55A1 smoothbore cannon",
+        "secondary": [
+          "coaxial machine gun",
+          "roof-mounted machine gun / remote weapon station (customer-dependent)"
+        ]
+      },
+      "crew": {
+        "capacity": 4,
+        "layout": "Driver in hull; commander, gunner and loader in turret.",
+        "internalLayoutDisclosure": "High-level public description only."
+      },
+      "protection": {
+        "armorTechnology": "Modular composite armor and additional protection packages; exact composition and protection ratings are not public.",
+        "activeProtectionSystem": "EuroTrophy hard-kill APS is part of the German 2A8 configuration; customer equipment may differ.",
+        "fireSuppression": "Automatic fire detection and suppression; exact configuration details are not consistently published.",
+        "nbcProtection": "NBC filtration and overpressure protection.",
+        "crewProtectionFeatures": [
+          "Separated ammunition storage with blow-off panels.",
+          "Modular protection packages.",
+          "Exact internal armor layout is not publicly disclosed."
+        ]
+      },
+      "limitations": [
+        "Combat mass can restrict access to bridges and impose substantial transport and recovery requirements.",
+        "Configuration and delivered equipment vary by customer."
+      ],
+      "reliabilityConcerns": [
+        "No 2A8 fleet reliability record is mature enough for a robust public comparative assessment."
+      ],
+      "imageAssets": {
+        "referenceIllustration": "assets/images/tanks/leopard-2a8.svg",
+        "views": [
+          "three-quarter-front",
+          "side",
+          "front",
+          "rear"
+        ],
+        "kind": "original-schematic-svg",
+        "engineeringAccuracy": "illustrative; not a dimensioned engineering drawing"
+      },
+      "sources": [
+        {
+          "title": "KNDS — Leopard 2",
+          "type": "manufacturer",
+          "url": "https://www.knds.de/en/systems-products/tracked-vehicles/main-battle-tank/leopard-2/"
+        },
+        {
+          "title": "KNDS — Leopard 2A8 programme",
+          "type": "manufacturer",
+          "url": "https://www.knds.de/en/systems-products/tracked-vehicles/main-battle-tank/leopard-2/leopard-2-a8/"
+        },
+        {
+          "title": "German Federal Ministry of Defence — Leopard 2",
+          "type": "government",
+          "url": "https://www.bundeswehr.de/en/equipment-main-equipment/military-equipment/leo-2-a7v"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "medium",
+        "estimatedFields": [
+          "combatWeight",
+          "dimensions",
+          "operationalRange"
+        ],
+        "unavailableOrClassifiedFields": [
+          "armor composition and protection ratings"
+        ],
+        "notes": "Powerpack and weapon are established Leopard 2 family specifications; weight, equipment and operational-entry status need customer-specific confirmation."
+      }
+    },
+    {
+      "id": "t-90m",
+      "name": "T-90M Proryv",
+      "country": "Russia",
+      "manufacturer": "Uralvagonzavod",
+      "introductionYear": {
+        "value": 2020,
+        "note": "Approximate start of deliveries/service for the T-90M production variant."
+      },
+      "generation": "Third-generation MBT; modernized T-90 production variant",
+      "operationalStatus": {
+        "category": "operational",
+        "summary": "In Russian service and series production; field equipment and protection fit vary across batches.",
+        "asOf": "2026-12-14",
+        "confidence": "medium"
+      },
+      "specifications": {
+        "combatWeight": {
+          "value": 48,
+          "unit": "t",
+          "confidence": "medium",
+          "note": "Approximate, configuration-dependent."
+        },
+        "crewCapacity": {
+          "value": 3,
+          "unit": "people",
+          "confidence": "high"
+        },
+        "dimensions": {
+          "length": {
+            "value": 9.63,
+            "unit": "m",
+            "note": "Overall length with gun forward; published measurements vary."
+          },
+          "width": {
+            "value": 3.78,
+            "unit": "m",
+            "note": "With side skirts."
+          },
+          "height": {
+            "value": 2.23,
+            "unit": "m",
+            "note": "Approximate."
+          }
+        },
+        "mainArmamentCaliber": {
+          "value": 125,
+          "unit": "mm"
+        },
+        "secondaryArmamentCategories": [
+          "coaxial 7.62 mm machine gun",
+          "roof-mounted 12.7 mm machine gun"
+        ]
+      },
+      "engine": {
+        "type": "V-92S2F V-12 liquid-cooled diesel",
+        "power": {
+          "value": 831,
+          "unit": "kW"
+        },
+        "confidence": "medium"
+      },
+      "mobility": {
+        "maximumRoadSpeed": {
+          "value": 60,
+          "unit": "km/h"
+        },
+        "operationalRange": {
+          "value": 550,
+          "unit": "km",
+          "note": "Frequently cited road range; external tanks and conditions affect figures."
+        }
+      },
+      "armament": {
+        "mainGun": "125 mm 2A46M-5 smoothbore cannon with autoloader",
+        "secondary": [
+          "coaxial machine gun",
+          "commander's roof-mounted machine gun"
+        ]
+      },
+      "crew": {
+        "capacity": 3,
+        "layout": "Driver in hull; commander and gunner in turret; autoloader handles main-gun ammunition.",
+        "internalLayoutDisclosure": "High-level public description only."
+      },
+      "protection": {
+        "armorTechnology": "Composite base armor with reactive armor modules; exact composition and protection ratings are not public.",
+        "activeProtectionSystem": "No standard hard-kill APS fit is confirmed in public references. Soft-kill / laser-warning equipment and add-on protection vary by vehicle.",
+        "fireSuppression": "Automatic fire detection and suppression reported for the family; exact T-90M fit is not well documented publicly.",
+        "nbcProtection": "NBC protection system reported; detailed filtration performance is not public.",
+        "crewProtectionFeatures": [
+          "Three-person crew enabled by an autoloader.",
+          "Ammunition arrangement is not isolated in the manner of rear-bustle western designs; exact batch layout should not be inferred.",
+          "Reactive armor and additional field protection vary by vehicle."
+        ]
+      },
+      "limitations": [
+        "Compact crewed fighting compartment and ammunition arrangement are known design trade-offs.",
+        "Add-on field protection is inconsistent and can change mobility and visibility."
+      ],
+      "reliabilityConcerns": [
+        "Public wartime loss and repair reporting does not provide a controlled fleet reliability rate; no comparable rate is asserted here."
+      ],
+      "imageAssets": {
+        "referenceIllustration": "assets/images/tanks/t-90m.svg",
+        "views": [
+          "three-quarter-front",
+          "side",
+          "front",
+          "rear"
+        ],
+        "kind": "original-schematic-svg",
+        "engineeringAccuracy": "illustrative; not a dimensioned engineering drawing"
+      },
+      "sources": [
+        {
+          "title": "Rostec — T-90M",
+          "type": "manufacturer / state corporation",
+          "url": "https://rostec.ru/en/"
+        },
+        {
+          "title": "Uralvagonzavod — products",
+          "type": "manufacturer",
+          "url": "https://uralvagonzavod.ru/"
+        },
+        {
+          "title": "International Institute for Strategic Studies — The Military Balance",
+          "type": "independent reference",
+          "url": "https://www.iiss.org/publications/the-military-balance/"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "medium",
+        "estimatedFields": [
+          "combatWeight",
+          "dimensions",
+          "enginePower",
+          "roadSpeed",
+          "operationalRange"
+        ],
+        "unavailableOrClassifiedFields": [
+          "armor composition and protection ratings",
+          "batch-specific APS and field equipment"
+        ],
+        "notes": "Public specifications are less consistent than those for NATO vehicles; detailed armor, production batches, APS fit and field modifications are opaque."
+      }
+    },
+    {
+      "id": "type-99a",
+      "name": "Type 99A",
+      "country": "China",
+      "manufacturer": "China North Industries Corporation (NORINCO)",
+      "introductionYear": {
+        "value": 2017,
+        "note": "First publicly displayed; actual service introduction is not publicly established."
+      },
+      "generation": "Third-generation MBT; publicly observed Type 99 family operational generation",
+      "operationalStatus": {
+        "category": "operational",
+        "summary": "In People's Liberation Army service. Publicly available detailed configuration and production data are limited.",
+        "asOf": "2026-12-14",
+        "confidence": "medium"
+      },
+      "specifications": {
+        "combatWeight": {
+          "value": 58,
+          "unit": "t",
+          "confidence": "low",
+          "note": "Open-source estimate; official figure not confirmed."
+        },
+        "crewCapacity": {
+          "value": 3,
+          "unit": "people",
+          "confidence": "medium"
+        },
+        "dimensions": {
+          "length": {
+            "value": "Unknown",
+            "unit": "m",
+            "note": "Public values depend on measurement convention and are not official."
+          },
+          "width": {
+            "value": "Unknown",
+            "unit": "m"
+          },
+          "height": {
+            "value": "Unknown",
+            "unit": "m"
+          }
+        },
+        "mainArmamentCaliber": {
+          "value": 125,
+          "unit": "mm"
+        },
+        "secondaryArmamentCategories": [
+          "coaxial machine gun",
+          "commander-operated machine gun; caliber/configuration not confirmed for all variants"
+        ]
+      },
+      "engine": {
+        "type": "Liquid-cooled diesel; precise Type 99A engine designation is not consistently confirmed in open sources",
+        "power": {
+          "value": "Unknown",
+          "unit": "kW"
+        },
+        "confidence": "low"
+      },
+      "mobility": {
+        "maximumRoadSpeed": {
+          "value": 80,
+          "unit": "km/h",
+          "note": "Frequently cited estimate; not an official independently confirmed figure."
+        },
+        "operationalRange": {
+          "value": 600,
+          "unit": "km",
+          "note": "Frequently cited estimate; conditions and fuel configuration unspecified."
+        }
+      },
+      "armament": {
+        "mainGun": "125 mm smoothbore cannon with autoloader",
+        "secondary": [
+          "coaxial machine gun",
+          "commander-operated machine gun; details vary in public reporting"
+        ]
+      },
+      "crew": {
+        "capacity": 3,
+        "layout": "Driver in hull; commander and gunner in turret; autoloader.",
+        "internalLayoutDisclosure": "Publicly available internal-layout detail is limited; no further layout is inferred."
+      },
+      "protection": {
+        "armorTechnology": "Composite armor and explosive reactive armor are reported; exact composition and protection ratings are not public.",
+        "activeProtectionSystem": "Laser-warning / dazzler equipment is reported on the Type 99 family. A standard hard-kill APS fit for Type 99A is not publicly confirmed.",
+        "fireSuppression": "Unknown",
+        "nbcProtection": "NBC protection is reported for the family; Type 99A system details are not public.",
+        "crewProtectionFeatures": [
+          "Three-person crew and autoloader.",
+          "Exact ammunition stowage, internal partitions and escape provisions are not publicly documented; no layout is inferred."
+        ]
+      },
+      "limitations": [
+        "Independent verification of detailed specifications is difficult because official technical disclosures are limited."
+      ],
+      "reliabilityConcerns": [
+        "No reliable public fleet reliability data found in the cited open references."
+      ],
+      "imageAssets": {
+        "referenceIllustration": "assets/images/tanks/type-99a.svg",
+        "views": [
+          "three-quarter-front",
+          "side",
+          "front",
+          "rear"
+        ],
+        "kind": "original-schematic-svg",
+        "engineeringAccuracy": "illustrative; uncertain details intentionally omitted"
+      },
+      "sources": [
+        {
+          "title": "NORINCO — defence products",
+          "type": "manufacturer",
+          "url": "https://www.norinco.com/ (Chinese-language corporate site)"
+        },
+        {
+          "title": "U.S. Department of Defense — Military and Security Developments Involving the PRC",
+          "type": "government",
+          "url": "https://www.defense.gov/Spotlights/2024-China-Military-Power-Report/"
+        },
+        {
+          "title": "International Institute for Strategic Studies — The Military Balance",
+          "type": "independent reference",
+          "url": "https://www.iiss.org/publications/the-military-balance/"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "low-medium",
+        "estimatedFields": [
+          "combatWeight",
+          "enginePower",
+          "roadSpeed",
+          "operationalRange"
+        ],
+        "unavailableOrClassifiedFields": [
+          "dimensions",
+          "armor composition and protection ratings",
+          "fire suppression details",
+          "hard-kill APS status"
+        ],
+        "notes": "Operational identification and 125 mm armament are high confidence; numerical performance values are open-source estimates and several fields remain Unknown."
+      }
+    },
+    {
+      "id": "k2",
+      "name": "K2 Black Panther",
+      "country": "South Korea",
+      "manufacturer": "Hyundai Rotem",
+      "introductionYear": {
+        "value": 2014,
+        "note": "Entered Republic of Korea Army service."
+      },
+      "generation": "Third-generation MBT",
+      "operationalStatus": {
+        "category": "operational",
+        "summary": "In Republic of Korea Army service; production and export configurations differ.",
+        "asOf": "2026-12-14",
+        "confidence": "high"
+      },
+      "specifications": {
+        "combatWeight": {
+          "value": 55,
+          "unit": "t",
+          "confidence": "medium"
+        },
+        "crewCapacity": {
+          "value": 3,
+          "unit": "people",
+          "confidence": "high"
+        },
+        "dimensions": {
+          "length": {
+            "value": 10.8,
+            "unit": "m",
+            "note": "Overall length with gun forward."
+          },
+          "width": {
+            "value": 3.6,
+            "unit": "m"
+          },
+          "height": {
+            "value": 2.4,
+            "unit": "m"
+          }
+        },
+        "mainArmamentCaliber": {
+          "value": 120,
+          "unit": "mm"
+        },
+        "secondaryArmamentCategories": [
+          "coaxial 7.62 mm machine gun",
+          "commander-operated 12.7 mm machine gun"
+        ]
+      },
+      "engine": {
+        "type": "Doosan Infracore DV27K V-12 diesel (early production); powerpack details vary by production block and export customer",
+        "power": {
+          "value": 1103,
+          "unit": "kW"
+        },
+        "confidence": "medium"
+      },
+      "mobility": {
+        "maximumRoadSpeed": {
+          "value": 70,
+          "unit": "km/h"
+        },
+        "operationalRange": {
+          "value": 450,
+          "unit": "km"
+        }
+      },
+      "armament": {
+        "mainGun": "120 mm L/55 smoothbore cannon with autoloader",
+        "secondary": [
+          "coaxial machine gun",
+          "commander-operated machine gun"
+        ]
+      },
+      "crew": {
+        "capacity": 3,
+        "layout": "Driver in hull; commander and gunner in turret; autoloader.",
+        "internalLayoutDisclosure": "High-level public description only."
+      },
+      "protection": {
+        "armorTechnology": "Composite and modular armor; composition and protection ratings are classified.",
+        "activeProtectionSystem": "Laser-warning and soft-kill countermeasures are reported. Hard-kill KAPS integration has been developed/tested, but standard operational fit is not confirmed for all vehicles.",
+        "fireSuppression": "Automatic fire suppression is reported; detailed fit not consistently published.",
+        "nbcProtection": "NBC protection system.",
+        "crewProtectionFeatures": [
+          "Three-person crew with an autoloader.",
+          "Hydropneumatic suspension can adjust hull attitude and ground clearance.",
+          "Exact armor and ammunition protection details are not public."
+        ]
+      },
+      "limitations": [
+        "Complex powerpack supply and early-production transmission issues have been reported publicly; applicability varies by production block.",
+        "Export configuration and domestic configuration are not interchangeable for all specifications."
+      ],
+      "reliabilityConcerns": [
+        "Early-series powerpack / transmission integration challenges have been reported; later production configurations differ, and a single fleet-wide reliability rate is not available."
+      ],
+      "imageAssets": {
+        "referenceIllustration": "assets/images/tanks/k2.svg",
+        "views": [
+          "three-quarter-front",
+          "side",
+          "front",
+          "rear"
+        ],
+        "kind": "original-schematic-svg",
+        "engineeringAccuracy": "illustrative; not a dimensioned engineering drawing"
+      },
+      "sources": [
+        {
+          "title": "Hyundai Rotem — K2",
+          "type": "manufacturer",
+          "url": "https://www.hyundai-rotem.co.kr/eng/business/defense/contents.do"
+        },
+        {
+          "title": "Defense Acquisition Program Administration (DAPA)",
+          "type": "government",
+          "url": "https://www.dapa.go.kr/dapa_en/main.do"
+        },
+        {
+          "title": "Republic of Korea Ministry of National Defense",
+          "type": "government",
+          "url": "https://www.mnd.go.kr/mbshome/mbs/mndEN/"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "medium-high",
+        "estimatedFields": [
+          "combatWeight",
+          "dimensions",
+          "operationalRange"
+        ],
+        "unavailableOrClassifiedFields": [
+          "armor composition and protection ratings",
+          "production-block-specific APS fit"
+        ],
+        "notes": "Manufacturer and government information supports core published figures; powerpack block, APS fit and some detailed protection features differ or are not public."
+      }
+    },
+    {
+      "id": "type-10",
+      "name": "Type 10",
+      "country": "Japan",
+      "manufacturer": "Mitsubishi Heavy Industries",
+      "introductionYear": {
+        "value": 2012,
+        "note": "Entered Japan Ground Self-Defense Force service."
+      },
+      "generation": "Third-generation MBT",
+      "operationalStatus": {
+        "category": "operational",
+        "summary": "In Japan Ground Self-Defense Force service.",
+        "asOf": "2026-12-14",
+        "confidence": "high"
+      },
+      "specifications": {
+        "combatWeight": {
+          "value": 44,
+          "unit": "t",
+          "confidence": "high",
+          "note": "Base published configuration; additional armor raises weight."
+        },
+        "crewCapacity": {
+          "value": 3,
+          "unit": "people",
+          "confidence": "high"
+        },
+        "dimensions": {
+          "length": {
+            "value": 9.42,
+            "unit": "m",
+            "note": "Overall length with gun forward."
+          },
+          "width": {
+            "value": 3.24,
+            "unit": "m"
+          },
+          "height": {
+            "value": 2.3,
+            "unit": "m"
+          }
+        },
+        "mainArmamentCaliber": {
+          "value": 120,
+          "unit": "mm"
+        },
+        "secondaryArmamentCategories": [
+          "coaxial 7.62 mm machine gun",
+          "commander-operated 12.7 mm machine gun"
+        ]
+      },
+      "engine": {
+        "type": "Mitsubishi 8VA34WTK V-8 diesel",
+        "power": {
+          "value": 883,
+          "unit": "kW"
+        },
+        "confidence": "medium"
+      },
+      "mobility": {
+        "maximumRoadSpeed": {
+          "value": 70,
+          "unit": "km/h",
+          "note": "Forward and reverse maximum speeds are commonly reported as equal."
+        },
+        "operationalRange": {
+          "value": "Unknown",
+          "unit": "km",
+          "note": "A consistent official public road-range figure was not established."
+        }
+      },
+      "armament": {
+        "mainGun": "120 mm smoothbore cannon; gun manufacturer/model details vary among public references",
+        "secondary": [
+          "coaxial machine gun",
+          "commander-operated machine gun"
+        ]
+      },
+      "crew": {
+        "capacity": 3,
+        "layout": "Driver in hull; commander and gunner in turret; autoloader.",
+        "internalLayoutDisclosure": "High-level public description only."
+      },
+      "protection": {
+        "armorTechnology": "Modular composite armor with removable modules; exact composition and protection ratings are not public.",
+        "activeProtectionSystem": "No standard hard-kill APS publicly confirmed.",
+        "fireSuppression": "Automatic fire suppression; detailed specifications are not public.",
+        "nbcProtection": "NBC protection system.",
+        "crewProtectionFeatures": [
+          "Three-person crew and autoloader.",
+          "Modular armor permits configuration for mobility and transport constraints.",
+          "Exact internal armor and ammunition layout details are not inferred."
+        ]
+      },
+      "limitations": [
+        "The 44 t figure applies to a base configuration; additional armor changes mass and transportability.",
+        "Optimized for Japanese road, bridge and deployment requirements; it is not directly comparable to heavier export-oriented configurations."
+      ],
+      "reliabilityConcerns": [
+        "No public, independently comparable fleet reliability rate identified."
+      ],
+      "imageAssets": {
+        "referenceIllustration": "assets/images/tanks/type-10.svg",
+        "views": [
+          "three-quarter-front",
+          "side",
+          "front",
+          "rear"
+        ],
+        "kind": "original-schematic-svg",
+        "engineeringAccuracy": "illustrative; not a dimensioned engineering drawing"
+      },
+      "sources": [
+        {
+          "title": "Japan Ministry of Defense — Type 10 tank",
+          "type": "government",
+          "url": "https://www.mod.go.jp/gsdf/equipment/tank/10.html"
+        },
+        {
+          "title": "Mitsubishi Heavy Industries — Defense",
+          "type": "manufacturer",
+          "url": "https://www.mhi.com/products/defense"
+        },
+        {
+          "title": "Japan Ground Self-Defense Force",
+          "type": "government",
+          "url": "https://www.mod.go.jp/gsdf/"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "high",
+        "estimatedFields": [
+          "operationalRange"
+        ],
+        "unavailableOrClassifiedFields": [
+          "armor composition and protection ratings",
+          "range and detailed protection"
+        ],
+        "notes": "Officially published basic dimensions, mass, crew and speed are well established; range and detailed protection are not."
+      }
+    },
+    {
+      "id": "arjun-mk1a",
+      "name": "Arjun Mk1A",
+      "country": "India",
+      "manufacturer": "Combat Vehicles Research and Development Establishment (DRDO); production by Armoured Vehicles Nigam Limited (AVANI)",
+      "introductionYear": {
+        "value": "Unknown",
+        "note": "Order placement in 2021 is not an operational introduction date; Mk1A-wide service entry is not confirmed here."
+      },
+      "generation": "Third-generation indigenous MBT; Mk1A upgrade",
+      "operationalStatus": {
+        "category": "ordered / production programme",
+        "summary": "Mk1A has been ordered and is undergoing production and delivery activity; distinguish it from the in-service Arjun Mk1. Mk1A-wide operational fielding is not assumed without a dated acceptance/service-entry notice.",
+        "asOf": "2026-12-14",
+        "confidence": "low-medium"
+      },
+      "specifications": {
+        "combatWeight": {
+          "value": 68.5,
+          "unit": "t",
+          "confidence": "medium"
+        },
+        "crewCapacity": {
+          "value": 4,
+          "unit": "people",
+          "confidence": "high"
+        },
+        "dimensions": {
+          "length": {
+            "value": 10.19,
+            "unit": "m",
+            "note": "Overall length with gun forward; public Mk1/Mk1A measurement conventions differ."
+          },
+          "width": {
+            "value": 3.95,
+            "unit": "m"
+          },
+          "height": {
+            "value": 3.03,
+            "unit": "m"
+          }
+        },
+        "mainArmamentCaliber": {
+          "value": 120,
+          "unit": "mm"
+        },
+        "secondaryArmamentCategories": [
+          "coaxial 7.62 mm machine gun",
+          "commander-operated 12.7 mm machine gun"
+        ]
+      },
+      "engine": {
+        "type": "MTU MB 838 Ka-501 V-12 diesel",
+        "power": {
+          "value": 1044,
+          "unit": "kW"
+        },
+        "confidence": "medium",
+        "note": "Commonly cited for the Arjun family; Mk1A powerpack configuration should be confirmed against delivery batch."
+      },
+      "mobility": {
+        "maximumRoadSpeed": {
+          "value": 70,
+          "unit": "km/h"
+        },
+        "operationalRange": {
+          "value": 450,
+          "unit": "km",
+          "note": "Commonly published family figure; conditions and variant may differ."
+        }
+      },
+      "armament": {
+        "mainGun": "120 mm rifled cannon",
+        "secondary": [
+          "coaxial machine gun",
+          "commander-operated machine gun"
+        ]
+      },
+      "crew": {
+        "capacity": 4,
+        "layout": "Driver in hull; commander, gunner and loader in turret.",
+        "internalLayoutDisclosure": "High-level public description only."
+      },
+      "protection": {
+        "armorTechnology": "Kanchan composite armor and add-on protection are reported; exact composition and protection ratings are not public.",
+        "activeProtectionSystem": "No standard hard-kill APS publicly confirmed for Mk1A.",
+        "fireSuppression": "Fire detection and suppression system reported; detailed system specification not public.",
+        "nbcProtection": "NBC protection / filtration system reported.",
+        "crewProtectionFeatures": [
+          "Four-person crew.",
+          "Mk1A incorporates revised sights, electronics and protection features relative to Mk1; exact layout remains undisclosed.",
+          "No classified armor values or internal layout are inferred."
+        ]
+      },
+      "limitations": [
+        "High combat mass can constrain bridge crossing and strategic transport.",
+        "Mk1A programme schedules and production quantities have experienced delays; delivery status should be checked against current official releases."
+      ],
+      "reliabilityConcerns": [
+        "Public debate and programme reporting cite weight, availability and supportability challenges for the Arjun family; there is no robust public Mk1A fleet reliability rate."
+      ],
+      "imageAssets": {
+        "referenceIllustration": "assets/images/tanks/arjun-mk1a.svg",
+        "views": [
+          "three-quarter-front",
+          "side",
+          "front",
+          "rear"
+        ],
+        "kind": "original-schematic-svg",
+        "engineeringAccuracy": "illustrative; not a dimensioned engineering drawing"
+      },
+      "sources": [
+        {
+          "title": "DRDO — Arjun Mk1A",
+          "type": "government / developer",
+          "url": "https://www.drdo.gov.in/drdo/technology-cluster/major-products/armoured-vehicles/arjun-mk-1a"
+        },
+        {
+          "title": "Press Information Bureau, Government of India — Arjun Mk1A order",
+          "type": "government",
+          "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1704989"
+        },
+        {
+          "title": "Armoured Vehicles Nigam Limited",
+          "type": "manufacturer",
+          "url": "https://avnl.co.in/"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "medium",
+        "estimatedFields": [
+          "combatWeight",
+          "dimensions",
+          "enginePower",
+          "roadSpeed",
+          "operationalRange"
+        ],
+        "unavailableOrClassifiedFields": [
+          "armor composition and protection ratings",
+          "Mk1A batch-specific powerpack configuration"
+        ],
+        "notes": "Family specifications are available from Indian government sources; Mk1A delivery, powerpack batch and service status remain the key uncertainty."
+      }
+    },
+    {
+      "id": "merkava-mk4-barak",
+      "name": "Merkava Mk.4 Barak",
+      "country": "Israel",
+      "manufacturer": "Israel Ministry of Defense, Directorate of Defense Research & Development / Merkava and Armored Vehicles Directorate (MANTAK)",
+      "introductionYear": {
+        "value": 2023,
+        "note": "Initial delivery/service announcement for the Barak modernization."
+      },
+      "generation": "Fourth-generation Merkava; Barak operational modernization",
+      "operationalStatus": {
+        "category": "operational",
+        "summary": "Barak-equipped vehicles have entered IDF service; Barak is a modernization package for the Merkava Mk.4 family rather than a wholly new hull design.",
+        "asOf": "2026-12-14",
+        "confidence": "medium"
+      },
+      "specifications": {
+        "combatWeight": {
+          "value": 65,
+          "unit": "t",
+          "confidence": "low-medium",
+          "note": "Common Mk.4 family estimate; Barak configuration-specific figure not officially published."
+        },
+        "crewCapacity": {
+          "value": 4,
+          "unit": "people",
+          "confidence": "high"
+        },
+        "dimensions": {
+          "length": {
+            "value": "Unknown",
+            "unit": "m",
+            "note": "Public Mk.4 figures vary with gun-forward convention; Barak-specific figure not published."
+          },
+          "width": {
+            "value": "Unknown",
+            "unit": "m"
+          },
+          "height": {
+            "value": "Unknown",
+            "unit": "m"
+          }
+        },
+        "mainArmamentCaliber": {
+          "value": 120,
+          "unit": "mm"
+        },
+        "secondaryArmamentCategories": [
+          "coaxial machine gun",
+          "commander-operated machine gun / remote weapon station",
+          "60 mm internal mortar"
+        ]
+      },
+      "engine": {
+        "type": "General Dynamics GD883 V-12 diesel (Merkava Mk.4 family)",
+        "power": {
+          "value": 1103,
+          "unit": "kW"
+        },
+        "confidence": "medium"
+      },
+      "mobility": {
+        "maximumRoadSpeed": {
+          "value": 64,
+          "unit": "km/h",
+          "note": "Common family figure; variant-specific values not public."
+        },
+        "operationalRange": {
+          "value": "Unknown",
+          "unit": "km",
+          "note": "A reliable Barak-specific range figure is not publicly confirmed."
+        }
+      },
+      "armament": {
+        "mainGun": "120 mm MG253 smoothbore cannon",
+        "secondary": [
+          "coaxial machine gun",
+          "remote weapon station / machine gun",
+          "60 mm mortar"
+        ]
+      },
+      "crew": {
+        "capacity": 4,
+        "layout": "Four-person crew; family layout described at high level in public sources.",
+        "internalLayoutDisclosure": "Detailed Barak arrangement is not inferred."
+      },
+      "protection": {
+        "armorTechnology": "Modular special armor; exact composition and protection levels are classified.",
+        "activeProtectionSystem": "Trophy hard-kill APS, standard on the Merkava Mk.4 family and retained on Barak.",
+        "fireSuppression": "Fire detection and suppression reported; detailed Barak configuration is not public.",
+        "nbcProtection": "NBC protection system; Barak-specific technical details are not public.",
+        "crewProtectionFeatures": [
+          "Front-mounted powerpack is part of the family design and provides an additional structural barrier; it is not a quantified armor rating.",
+          "Trophy APS is integrated with the vehicle.",
+          "Barak adds digital crew aids and situational-awareness features; internal layout and classified protection details are not inferred."
+        ]
+      },
+      "limitations": [
+        "Barak-specific performance, dimensions and protection data are deliberately not published in detail.",
+        "High mass and specialized support demands apply to the Mk.4 family."
+      ],
+      "reliabilityConcerns": [
+        "No public, independently comparable Barak fleet reliability rate identified."
+      ],
+      "imageAssets": {
+        "referenceIllustration": "assets/images/tanks/merkava-mk4-barak.svg",
+        "views": [
+          "three-quarter-front",
+          "side",
+          "front",
+          "rear"
+        ],
+        "kind": "original-schematic-svg",
+        "engineeringAccuracy": "illustrative; sensitive and unpublished details omitted"
+      },
+      "sources": [
+        {
+          "title": "Israel Ministry of Defense — Merkava Mk.4 Barak",
+          "type": "government",
+          "url": "https://www.mod.gov.il/en/press-releases/Pages/merkava-mk4-barak.aspx"
+        },
+        {
+          "title": "Israel Ministry of Defense — Directorate of Defense Research & Development",
+          "type": "government",
+          "url": "https://www.mod.gov.il/en/departments/Pages/ddrd.aspx"
+        },
+        {
+          "title": "Rafael — Trophy Active Protection System",
+          "type": "manufacturer",
+          "url": "https://www.rafael.co.il/system/trophy-aps/"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "medium",
+        "estimatedFields": [
+          "combatWeight",
+          "enginePower",
+          "roadSpeed"
+        ],
+        "unavailableOrClassifiedFields": [
+          "Barak-specific dimensions and operationalRange",
+          "armor composition and protection ratings",
+          "internal layout"
+        ],
+        "notes": "Service entry and Trophy integration are supported by official material; many Barak-specific dimensions and performance details are not disclosed."
+      }
+    },
+    {
+      "id": "challenger-3",
+      "name": "Challenger 3",
+      "country": "United Kingdom",
+      "manufacturer": "Rheinmetall BAE Systems Land (RBSL)",
+      "introductionYear": {
+        "value": "Unknown",
+        "note": "Prototype publicly unveiled in 2024; it has not entered operational service."
+      },
+      "generation": "Deep modernization of Challenger 2; new turret and 120 mm smoothbore armament",
+      "operationalStatus": {
+        "category": "development / prototype trials",
+        "summary": "Prototype and qualification programme; not an operational British Army tank. Planned delivery and initial operating dates are programme targets, not evidence of fielding.",
+        "asOf": "2026-12-14",
+        "confidence": "high"
+      },
+      "specifications": {
+        "combatWeight": {
+          "value": "Unknown",
+          "unit": "t",
+          "note": "Final operational mass has not been consistently published."
+        },
+        "crewCapacity": {
+          "value": 4,
+          "unit": "people",
+          "confidence": "high"
+        },
+        "dimensions": {
+          "length": {
+            "value": "Unknown",
+            "unit": "m"
+          },
+          "width": {
+            "value": "Unknown",
+            "unit": "m"
+          },
+          "height": {
+            "value": "Unknown",
+            "unit": "m"
+          }
+        },
+        "mainArmamentCaliber": {
+          "value": 120,
+          "unit": "mm"
+        },
+        "secondaryArmamentCategories": [
+          "coaxial 7.62 mm machine gun",
+          "commander-operated 7.62 mm machine gun / remote weapon station"
+        ]
+      },
+      "engine": {
+        "type": "Perkins CV12-9A V-12 diesel (Challenger 2-derived powerpack; final programme configuration subject to confirmation)",
+        "power": {
+          "value": 895,
+          "unit": "kW"
+        },
+        "confidence": "medium"
+      },
+      "mobility": {
+        "maximumRoadSpeed": {
+          "value": "Unknown",
+          "unit": "km/h",
+          "note": "No verified operational-configuration figure."
+        },
+        "operationalRange": {
+          "value": "Unknown",
+          "unit": "km",
+          "note": "No verified operational-configuration figure."
+        }
+      },
+      "armament": {
+        "mainGun": "120 mm Rheinmetall L55A1 smoothbore cannon",
+        "secondary": [
+          "coaxial machine gun",
+          "commander-operated machine gun / remote weapon station"
+        ]
+      },
+      "crew": {
+        "capacity": 4,
+        "layout": "Driver in hull; commander, gunner and loader in turret.",
+        "internalLayoutDisclosure": "High-level programme description only."
+      },
+      "protection": {
+        "armorTechnology": "New modular armor architecture; exact composition and protection ratings are classified.",
+        "activeProtectionSystem": "Trophy APS integration is part of the programme; operational fleet fit and final configuration are not yet established.",
+        "fireSuppression": "Vehicle fire detection and suppression planned; final operational details not public.",
+        "nbcProtection": "Inherited / upgraded NBC protection is expected; final configuration not publicly specified.",
+        "crewProtectionFeatures": [
+          "Four-person crew retained.",
+          "New turret, digital architecture and protection improvements are programme features.",
+          "Prototype status means final protection layout and production fit may change."
+        ]
+      },
+      "limitations": [
+        "Not in operational service; prototype specifications can change before production acceptance.",
+        "Public performance and mass data are incomplete."
+      ],
+      "reliabilityConcerns": [
+        "No operational fleet reliability evidence exists yet; prototype trial findings should not be treated as fleet data."
+      ],
+      "imageAssets": {
+        "referenceIllustration": "assets/images/tanks/challenger-3.svg",
+        "views": [
+          "three-quarter-front",
+          "side",
+          "front",
+          "rear"
+        ],
+        "kind": "original-schematic-svg",
+        "engineeringAccuracy": "prototype-stage schematic; not a dimensioned engineering drawing"
+      },
+      "sources": [
+        {
+          "title": "UK Ministry of Defence — Challenger 3",
+          "type": "government",
+          "url": "https://www.gov.uk/government/collections/challenger-3"
+        },
+        {
+          "title": "Rheinmetall BAE Systems Land — Challenger 3",
+          "type": "manufacturer",
+          "url": "https://rbsl.com/our-business/challenger-3"
+        },
+        {
+          "title": "UK Parliament — Challenger 3 programme",
+          "type": "government",
+          "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-9525/"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "medium",
+        "estimatedFields": [],
+        "unavailableOrClassifiedFields": [
+          "combatWeight",
+          "dimensions",
+          "roadSpeed",
+          "operationalRange",
+          "armor composition and protection ratings",
+          "production APS fit"
+        ],
+        "notes": "Programme designation, crew, gun and development status are high confidence; operational configuration, mass and mobility remain unverified."
+      }
+    },
+    {
+      "id": "altay",
+      "name": "Altay",
+      "country": "Turkey",
+      "manufacturer": "BMC",
+      "introductionYear": {
+        "value": 2023,
+        "note": "Serial-production programme launched; this is not an operational service-entry date."
+      },
+      "generation": "Third-generation MBT; Turkish design and production programme",
+      "operationalStatus": {
+        "category": "initial production / delivery programme",
+        "summary": "Serial-production and handover activity has been announced; initial batch powerpack differs from the planned indigenous BATU configuration. Widespread operational service is not assumed without confirmed unit fielding.",
+        "asOf": "2026-12-14",
+        "confidence": "low-medium"
+      },
+      "specifications": {
+        "combatWeight": {
+          "value": 65,
+          "unit": "t",
+          "confidence": "low-medium",
+          "note": "Approximate programme figure; final equipment changes mass."
+        },
+        "crewCapacity": {
+          "value": 4,
+          "unit": "people",
+          "confidence": "high"
+        },
+        "dimensions": {
+          "length": {
+            "value": 10.97,
+            "unit": "m",
+            "note": "Approximate overall length with gun forward."
+          },
+          "width": {
+            "value": 3.76,
+            "unit": "m"
+          },
+          "height": {
+            "value": 2.51,
+            "unit": "m"
+          }
+        },
+        "mainArmamentCaliber": {
+          "value": 120,
+          "unit": "mm"
+        },
+        "secondaryArmamentCategories": [
+          "coaxial 7.62 mm machine gun",
+          "commander-operated 12.7 mm machine gun / remote weapon station"
+        ]
+      },
+      "engine": {
+        "type": "Initial batch: Doosan DV27K diesel powerpack; planned later configuration: domestic BMC BATU powerpack",
+        "power": {
+          "value": 1103,
+          "unit": "kW"
+        },
+        "confidence": "low-medium",
+        "note": "Approximately 1103 kW class; exact engine / transmission fit depends on batch."
+      },
+      "mobility": {
+        "maximumRoadSpeed": {
+          "value": 65,
+          "unit": "km/h"
+        },
+        "operationalRange": {
+          "value": 450,
+          "unit": "km",
+          "note": "Commonly cited programme figure; production configuration may differ."
+        }
+      },
+      "armament": {
+        "mainGun": "120 mm L/55 smoothbore cannon",
+        "secondary": [
+          "coaxial machine gun",
+          "commander-operated machine gun / remote weapon station"
+        ]
+      },
+      "crew": {
+        "capacity": 4,
+        "layout": "Driver in hull; commander, gunner and loader in turret.",
+        "internalLayoutDisclosure": "High-level public description only."
+      },
+      "protection": {
+        "armorTechnology": "Modular composite armor and add-on protection; exact composition and ratings are not public.",
+        "activeProtectionSystem": "ASELSAN AKKOR hard-kill APS is planned / integrated in the programme; standard fit on delivered production vehicles requires batch-level confirmation.",
+        "fireSuppression": "Fire detection and suppression system reported; detailed configuration not public.",
+        "nbcProtection": "NBC protection system reported; detailed filtration data not public.",
+        "crewProtectionFeatures": [
+          "Four-person crew.",
+          "Modular armor and digital fire-control systems.",
+          "Exact internal layout, armor values and ammunition protection are not publicly disclosed."
+        ]
+      },
+      "limitations": [
+        "Engine and transmission supply have affected programme schedules; configuration is batch-dependent.",
+        "High mass imposes transport and bridge constraints."
+      ],
+      "reliabilityConcerns": [
+        "No operational fleet reliability record is mature enough for comparison; prototype and initial-production results should be distinguished."
+      ],
+      "imageAssets": {
+        "referenceIllustration": "assets/images/tanks/altay.svg",
+        "views": [
+          "three-quarter-front",
+          "side",
+          "front",
+          "rear"
+        ],
+        "kind": "original-schematic-svg",
+        "engineeringAccuracy": "illustrative; not a dimensioned engineering drawing"
+      },
+      "sources": [
+        {
+          "title": "BMC — Altay Main Battle Tank",
+          "type": "manufacturer",
+          "url": "https://www.bmc.com.tr/en/defense-industry/altay-main-battle-tank"
+        },
+        {
+          "title": "Presidency of Defence Industries (SSB), Türkiye",
+          "type": "government",
+          "url": "https://www.ssb.gov.tr/en"
+        },
+        {
+          "title": "ASELSAN — AKKOR active protection system",
+          "type": "manufacturer",
+          "url": "https://www.aselsan.com/en/defence/product/akkor-active-protection-system"
+        }
+      ],
+      "dataConfidence": {
+        "overall": "medium-low",
+        "estimatedFields": [
+          "combatWeight",
+          "dimensions",
+          "enginePower",
+          "roadSpeed",
+          "operationalRange"
+        ],
+        "unavailableOrClassifiedFields": [
+          "armor composition and protection ratings",
+          "batch-specific engine/transmission and APS fit"
+        ],
+        "notes": "Published headline specifications are available, but delivery status, initial-batch systems and final powerpack/APS fit require current official confirmation."
+      }
+    }
+  ]
+}

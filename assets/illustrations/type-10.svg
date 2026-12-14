@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 620" role="img" aria-label="Schematic multi-view illustration of Type 10">
+  <defs>
+    <linearGradient id="studio" x2="0" y2="1">
+      <stop stop-color="#f8faf9" />
+      <stop offset="1" stop-color="#e8edeb" />
+    </linearGradient>
+    <linearGradient id="paint" x2="0.8" y2="1">
+      <stop stop-color="#71806f" />
+      <stop offset="1" stop-color="#465548" />
+    </linearGradient>
+    <linearGradient id="shade" x2="0" y2="1">
+      <stop stop-color="#556454" />
+      <stop offset="1" stop-color="#29352d" />
+    </linearGradient>
+    <g id="board">
+      <rect width="1000" height="620" rx="18" fill="url(#studio)" />
+      <path d="M24 50H976M24 585H976" stroke="#c4ceca" />
+      <rect x="24" y="68" width="590" height="495" rx="8" fill="#f3f6f4" stroke="#ccd4d0" />
+      <rect x="630" y="68" width="346" height="238" rx="8" fill="#f3f6f4" stroke="#ccd4d0" />
+      <rect x="630" y="322" width="166" height="241" rx="8" fill="#f3f6f4" stroke="#ccd4d0" />
+      <rect x="810" y="322" width="166" height="241" rx="8" fill="#f3f6f4" stroke="#ccd4d0" />
+      <text x="42" y="35" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#36443b">REFERENCE ILLUSTRATION · SCHEMATIC</text>
+      <text x="642" y="91" font-family="Arial,sans-serif" font-size="11" font-weight="700" fill="#536258">SIDE</text>
+      <text x="642" y="345" font-family="Arial,sans-serif" font-size="11" font-weight="700" fill="#536258">FRONT</text>
+      <text x="822" y="345" font-family="Arial,sans-serif" font-size="11" font-weight="700" fill="#536258">REAR</text>
+      <text x="42" y="550" font-family="Arial,sans-serif" font-size="11" fill="#64716a">Illustrative silhouette — not to scale; unpublished details omitted.</text>
+      <path d="M74 500H566" stroke="#d4dbd7" stroke-width="2" />
+      <ellipse cx="329" cy="485" rx="205" ry="15" fill="#dbe1de" />
+      <g transform="translate(78 156)">
+        <path d="M48 249 97 202 363 202 439 242 437 305 80 305 42 286Z" fill="url(#paint)" stroke="#344137" stroke-width="3" />
+        <path d="M48 249 97 202 119 210 83 267 49 284Z" fill="#39463b" stroke="#29342d" stroke-width="2" />
+        <path d="M66 281 101 249 372 249 421 278 421 324 76 324 56 309Z" fill="#27312b" stroke="#19221d" stroke-width="3" />
+        <path d="M83 284 402 284 402 314 82 314Z" fill="#465347" />
+        <g fill="#839080" stroke="#263129" stroke-width="5">
+          <circle cx="112" cy="299" r="20" />
+          <circle cx="166" cy="299" r="20" />
+          <circle cx="220" cy="299" r="20" />
+          <circle cx="274" cy="299" r="20" />
+          <circle cx="328" cy="299" r="20" />
+          <circle cx="382" cy="299" r="20" />
+        </g>
+      </g>
+      <path d="M660 267H947" stroke="#d4dbd7" stroke-width="2" />
+      <path d="M650 520H776M830 520H956" stroke="#d4dbd7" stroke-width="2" />
+    </g>
+    <g id="sideBase">
+      <path d="M650 233 680 190 902 190 942 222 940 267 665 267 647 253Z" fill="#29332c" stroke="#1b241e" stroke-width="3" />
+      <path d="M667 224 695 196 891 196 926 225 922 248 674 248Z" fill="url(#paint)" stroke="#39463b" stroke-width="3" />
+      <g fill="#7f8a7c" stroke="#273129" stroke-width="4">
+        <circle cx="704" cy="239" r="17" />
+        <circle cx="748" cy="239" r="17" />
+        <circle cx="792" cy="239" r="17" />
+        <circle cx="836" cy="239" r="17" />
+        <circle cx="880" cy="239" r="17" />
+        <circle cx="915" cy="239" r="14" />
+      </g>
+      <path d="M674 217 681 210M915 214 926 221" stroke="#d4b377" stroke-width="5" />
+    </g>
+    <g id="frontBase">
+      <path d="M660 485 675 398 751 375 771 399 786 485Z" fill="url(#paint)" stroke="#344137" stroke-width="3" />
+      <path d="M650 487H782L774 519H657Z" fill="#29332c" stroke="#1b241e" stroke-width="3" />
+      <path d="M670 424 766 424 778 478 661 478Z" fill="#596756" stroke="#344137" stroke-width="3" />
+      <path d="M678 431 753 431 764 468 668 468Z" fill="#4a5749" />
+      <path d="M694 401 704 376 744 376 754 401Z" fill="#596756" stroke="#344137" stroke-width="3" />
+      <path d="M720 379 721 365 730 365 731 379" fill="#899585" stroke="#344137" stroke-width="2" />
+      <path d="M661 491H675M757 491H776" stroke="#8d998b" stroke-width="5" />
+    </g>
+    <g id="rearBase">
+      <path d="M840 485 855 399 930 375 951 399 965 485Z" fill="url(#paint)" stroke="#344137" stroke-width="3" />
+      <path d="M830 487H962L954 519H837Z" fill="#29332c" stroke="#1b241e" stroke-width="3" />
+      <path d="M849 425 945 425 957 478 840 478Z" fill="#596756" stroke="#344137" stroke-width="3" />
+      <path d="M870 438H934V469H870Z" fill="#3e493e" stroke="#29332c" stroke-width="3" />
+      <path d="M873 400 881 378 921 378 933 400Z" fill="#596756" stroke="#344137" stroke-width="3" />
+      <path d="M846 491H860M938 491H957" stroke="#8d998b" stroke-width="5" />
+      <circle cx="856" cy="412" r="8" fill="#b57556" />
+      <circle cx="949" cy="412" r="8" fill="#b57556" />
+    </g>
+    <g id="tail">
+      <path d="M24 585H976" stroke="#c4ceca" />
+      <text x="953" y="603" text-anchor="end" font-family="Arial,sans-serif" font-size="10" fill="#77837b">TANK LAB · PUBLIC-DOMAIN FACTS, ORIGINAL VECTOR ART</text>
+    </g>
+  </defs>
+  <title>Type 10 — schematic multi-view reference illustration</title>
+  <g>
+    <use href="#board" />
+    <text x="42" y="600" font-family="Arial,sans-serif" font-size="12" font-weight="700" fill="#536258">TYPE 10 · JAPAN</text>
+    <path d="M188 380 212 338 299 328 348 348 338 383Z" fill="#596756" stroke="#303b32" stroke-width="3" />
+    <path d="M209 350 231 327 292 327 324 345 313 363 216 365Z" fill="#748271" stroke="#303b32" stroke-width="2" />
+    <path d="M198 349 126 323 132 313 221 338Z" fill="#899585" stroke="#303b32" stroke-width="3" />
+    <use href="#sideBase" />
+    <path d="M741 160 760 143 806 142 840 157 849 178 836 192 737 192 726 180Z" fill="#596756" stroke="#303b32" stroke-width="3" />
+    <path d="M740 163 712 151 715 145 755 157Z" fill="#899585" stroke="#303b32" stroke-width="3" />
+    <use href="#frontBase" />
+    <use href="#rearBase" />
+    <use href="#tail" />
+  </g>
+</svg>
